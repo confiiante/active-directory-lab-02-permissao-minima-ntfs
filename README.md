@@ -55,15 +55,15 @@ Os prints abaixo demonstram a criação da estrutura de pastas, configuração d
 
 ### 1. Estrutura de pastas dos setores
 
-![Estrutura de pastas](prints/01-estrutura-pastas.png)
+![Estrutura de pastas](prints/estrutura-pastas.png)
 
 ### 2. Grupos de permissão criados
 
-![Grupos de permissão](prints/02-grupos-permissao.png)
+![Grupos de permissão](prints/grupos-permissao.png)
 
 ### 3. Usuária de teste e associação ao grupo
 
-![Usuária no grupo de leitura](prints/03-usuario-grupo-leitura.png)
+![Usuária no grupo de leitura](prints/usuario-grupo-leitura.png)
 
 ## O que aprendi
 
