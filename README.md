@@ -1,0 +1,1 @@
+# active-directory-lab-02-permissao-minima-ntfs
